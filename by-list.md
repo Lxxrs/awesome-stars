@@ -193,6 +193,7 @@
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
 - [google-deepmind/code-verification](https://github.com/google-deepmind/code-verification) - Verifying Signal's security at the machine-code level
+- [darkroomengineering/engine](https://github.com/darkroomengineering/engine) - Claude Code configuration — agents, skills, hooks & settings for Darkroom Engineering
 
 <a name="android"></a>
 
@@ -861,7 +862,7 @@
 - [chaitin/SafeLine](https://github.com/chaitin/SafeLine) - SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits.
 - [endurain-project/endurain](https://github.com/endurain-project/endurain) -  Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting environment
 - [clusterzx/paperless-ai](https://github.com/clusterzx/paperless-ai) - The next-gen AI DMS & Paperless-ngx companion. Auto-titles, tags, and files documents, rescues bad scans with local PaddleOCR (CPU/GPU), and lets you chat with your entire archive with cited sources. Supports OpenAI, Claude, Azure, Ollama (100% local), and OpenAI-compatible APIs.
-- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported supercharged document management system: scan, index and archive all your documents
+- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported open-source document management system: scan, index and archive all your documents
 
 <a name="iam-certs-proxy-vpn"></a>
 
@@ -1029,7 +1030,7 @@
 - [containerd/containerd](https://github.com/containerd/containerd) - An open and reliable container runtime
 - [docker/compose](https://github.com/docker/compose) - Define and run multi-container applications with Docker
 - [podman-container-tools/podman](https://github.com/podman-container-tools/podman) - Podman: A tool for managing OCI containers and pods.
-- [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) - Automate Docker container image updates
+- [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) - Automate Docker container updates
 - [lissy93/portainer-templates](https://github.com/lissy93/portainer-templates) - 🚢 800+ 1-click Portainer app templates
 - [GhostWriters/DockSTARTer](https://github.com/GhostWriters/DockSTARTer) - DockSTARTer helps you get started with running apps in Docker.
 - [louislam/dockge](https://github.com/louislam/dockge) - A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager
@@ -2052,6 +2053,7 @@
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 - [google-deepmind/code-verification](https://github.com/google-deepmind/code-verification) - Verifying Signal's security at the machine-code level
+- [sbilly/awesome-security](https://github.com/sbilly/awesome-security) - A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.
 
 <a name="smart-home"></a>
 
@@ -2174,6 +2176,7 @@
 - [typst-community/utpm](https://github.com/typst-community/utpm) - A package manager for local and remote Typst packages. 
 - [Bi0T1N/typst-iconic-salmon-svg](https://github.com/Bi0T1N/typst-iconic-salmon-svg) - A Typst library for Social Media references with icons based on scalable vector graphic (SVG).
 - [Sematre/typst-letter-pro](https://github.com/Sematre/typst-letter-pro) - DIN 5008 letter template for Typst
+- [Mc-Zen/tidy](https://github.com/Mc-Zen/tidy) - A documentation generator for Typst in Typst.
 
 <a name="unsorted"></a>
 
@@ -2375,6 +2378,7 @@
 - [php/php-src](https://github.com/php/php-src) - The PHP Interpreter
 - [freenet/freenet-core](https://github.com/freenet/freenet-core) - Declare your digital independence
 - [BSI-Bund/Stand-der-Technik-Bibliothek](https://github.com/BSI-Bund/Stand-der-Technik-Bibliothek) - Über die Stand-der-Technik-Bibliothek stellt das BSI seine Vorschriften und Richtlinien in einem maschinenlesbaren Format bereit. Inhalte werden hier sukzessive ergänzt.
+- [DavidAnson/markdownlint](https://github.com/DavidAnson/markdownlint) - A Node.js style checker and lint tool for Markdown/CommonMark files.
 
 <a name="vim-neovim"></a>
 
@@ -2445,6 +2449,7 @@
 - [nix-community/neovim-nightly-overlay](https://github.com/nix-community/neovim-nightly-overlay) - [maintainer=@GaetanLepage, @willruggiano]
 - [LGUG2Z/JeezyVim](https://github.com/LGUG2Z/JeezyVim) - A fast, reliable NeoVim configuration as a Nix Flake for people who want to use NeoVim as an editor and not as an IDE
 - [teal-language/tl](https://github.com/teal-language/tl) - The compiler for Teal, a typed dialect of Lua
+- [fannheyward/coc-markdownlint](https://github.com/fannheyward/coc-markdownlint) - markdownlint extension for coc.nvim
 
 <a name="web-dev-website-project"></a>
 
@@ -2639,6 +2644,7 @@
 - [welpo/tabi](https://github.com/welpo/tabi) - An accessible Zola theme with search, multi-language support, optional JavaScript, a perfect Lighthouse score, and comprehensive documentation. Crafted for personal websites and blogs.
 - [googlefonts/noto-emoji](https://github.com/googlefonts/noto-emoji) - Noto Emoji fonts
 - [lordmathis/hugo-theme-nix](https://github.com/lordmathis/hugo-theme-nix) - Nix is a simple, minimal theme for Hugo
+- [darkroomengineering/engine](https://github.com/darkroomengineering/engine) - Claude Code configuration — agents, skills, hooks & settings for Darkroom Engineering
 
 <a name="windows"></a>
 
